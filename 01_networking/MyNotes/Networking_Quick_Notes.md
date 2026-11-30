@@ -1,4 +1,4 @@
-# Networking and Systems — Quick Notes
+√Ω# Networking and Systems — Quick Notes
 
 Short refresher notes from the class and personal study material. Command syntax and feature limits vary by device; confirm with the target platform.
 
@@ -181,3 +181,64 @@ Read counter changes over time, not only lifetime totals. A redundant link witho
 - IANA, [Special-purpose IPv4 address registry](https://www.iana.org/assignments/iana-ipv4-special-registry).
 
 **Study reminder:** Work consistently; let finished work show progress.
+
+
+router on 
+![alt text](image.png)
+
+
+
+sub interafcae ›
+![alt text](image-1.png)
+
+Trubk auto negtiates
+router enable the switch
+Its not virtual interface and VI will have loopback but sub-interfae wull not have
+Router (config-if) #
+8LINK-5-CHANGED: Interface GigabitEthernet0/0/0, changed state to up
+8LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0/0, changed state to up
+Router (config-if) #end
+Router#
+8SYS-5-CONFIG_I: Configured from console by console
+Router#sh ip int br
+Interface
+GigabitEthernet0/0/0
+GigabitEthernet0/0/1
+GigabitEthernet0/0/2
+Vlan1
+IP-Address unassigned unassigned unassigned unassigned
+OK? Method Status
+YES unset
+YES
+unset
+YES unset
+YES unset
+Protocol
+up
+up
+administratively down down administratively down down administratively down down
+Router#
+Router#config t
+Enter configuration commands, one per line. End with CNTL/Z.
+Router (config) #int
+Router (config) #interface gi
+Router (config)#interface gigabitEthernet 0/0/0.10
+Router (config-subif) #
+8LINK-3-UPDOWN: Interface GigabitEthernet0/0/0.10, changed state to down
+8LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0/0.10, changed state to up
+Router (config-subif) #
+
+
+Configure IP in sub interface and assign up . 
+50 sub interface can be configured
+Add gateway as router interface ip 
+![alt text](image-3.png)
+
+Now use multilayer swithc and you do not need router.
+SFVI - swtih virutal interface
+Add. two 
+![alt text](image-4.png)
+default is L2
+enable L3 routing
+add GW
+Enable routing

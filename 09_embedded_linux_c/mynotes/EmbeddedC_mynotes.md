@@ -133,3 +133,25 @@ strace -f -e trace=process,openat,read,write,close <command>
 - [Linux man-pages](https://man7.org/linux/man-pages/)
 - [Linux kernel documentation](https://docs.kernel.org/)
 - [DPDK Poll Mode Drivers](https://doc.dpdk.org/guides/prog_guide/ethdev/ethdev.html)
+
+# C tips
+argc argv same like $1 $2 ..... 
+getenv calls env variable
+Heap VS stack --- if studenta dta should be retained for some other func to use then use heap , for simple calcualtion and exit use stack
+fprintf - like printf but you cand redirect the output to particaular file
+dropcache - a mehtod to clear dead heap memory. echo 1 | /proc/sys/vm/drop_cache.
+Now latest kernel - reclaim heap and stack memory unused.
+check orphanes mem - 
+```  ipcs
+```
+ python runs on PVM - python virtual machine
+BSS - block started b y symbol
+HEAP - malloc()  and then use free()
+sync - command to rubuild the kernel table.
+stack overflow - memory overflow to heap or 
+valgrind - to check memory leak
+fsanitize - 
+cat /proc/pid/mmap shows memmap pf heap stack etc
+read all the info provided by /proc/<pid>/
+
+
