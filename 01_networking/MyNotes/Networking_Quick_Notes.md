@@ -238,6 +238,7 @@ Now use multilayer swithc and you do not need router.
 SFVI - swtih virutal interface
 Add. two 
 ![alt text](image-4.png)
+
 default is L2
 enable L3 routing
 add GW
@@ -262,8 +263,31 @@ Request timed out - one way route
 ![alt text](image-6.png)
 
 router 3 cannot have default routes and rest has 
+### Float routing is type fo static rote
 
-### Tomorrow Dynaic routing
+### Tomorrow Dynamic routing
+![alt text](image-7.png)
+
+Best Path selection
+Matrix decides decides -- everyprotocal hs one matrix - 
+AD - adminsitrve distane will decide
+Direct cbale will have Zero , highest is 255
+OSPF - AD - 110
+RIP - 120 
+EIGRP - 90
+static route - admin dist is 1
+if two route has AD 1 then round robin happens.
+Add routes in 
 
 
+![alt text](image-8.png)
 
+When we use static route as backup route but with high AD value then its float route.
+### Float route
+
+reroute the traffic bu disconnecting Route3 and router4 cable.
+![alt text](image-9.png)
+
+
+#Dynamic routing
+RIP protocol - routing internet porotocol
