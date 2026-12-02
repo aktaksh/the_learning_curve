@@ -242,3 +242,28 @@ default is L2
 enable L3 routing
 add GW
 Enable routing
+
+### Router 
+Remote conenctivity and Direct connectivity
+manual , static
+Dynamic routing - OSPF BGP 
+router dont broadcast
+no shut. -
+sh ip route
+
+![alt text](image-5.png)
+
+No trunking needed and no vlan in router-- its all layer 2 concept
+stub network is default network in router.
+
+Default host unreachable - when there is no routing to go or come
+Request timed out - one way route 
+
+![alt text](image-6.png)
+
+router 3 cannot have default routes and rest has 
+
+### Tomorrow Dynaic routing
+
+
+
