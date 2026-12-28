@@ -155,3 +155,18 @@ cat /proc/pid/mmap shows memmap pf heap stack etc
 read all the info provided by /proc/<pid>/
 
 
+Telematic unit electoric control unit
+boot rom - sec=indary prohramloader
+ACPI - what hardware can beused without Device tree blob
+dTA for us .. DTB for kernel
+emmc card
+busybox - systemd in embedded - first svc whihc runs
+
+pipe os ipc
+FIFo isnamed pipe - unidirectional - 
+message queue - mq_open - bi directional
+shm_open shared memeory between 
+virtual address space - read again mmap /dev/shm
+pipe forks another pricess
+semaphores - meahcnish - sync multi process to use command shared resource.
+sem_wait sem_post

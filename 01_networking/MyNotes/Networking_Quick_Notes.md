@@ -289,5 +289,22 @@ reroute the traffic bu disconnecting Route3 and router4 cable.
 ![alt text](image-9.png)
 
 
+![alt text](image-10.png)
+
+
+
 #Dynamic routing
 RIP protocol - routing internet porotocol
+
+Dynamic routing - Auto detects and conects best path
+Floating route with the AD weight
+IGP and EGP are two types of routing dynamic
+Routing porotocol Based on :
+  distance vector - RIP and EIGRP 
+  Link state : OSPF , IS-IS
+  Path vector - BGP
+
+Static and Dynamic route can co-exist.
+
+
+
