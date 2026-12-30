@@ -10,7 +10,7 @@ Continue with the [CCNP syllabus](../01_networking/02_ccnp/00_syllabus.md), [wor
 
 ## Programming
 
-Use the [Python syllabus](../03_python/00_study_routes/syllabus_python.md) and [Python interview preparation](../03_python/00_study_routes/squarepoint_python_interview_preparation.md). Python and C++ exercises are indexed by folder and shown as source code. They are learning exercises and have not been executed or certified as production code.
+Use the [Python syllabus](../03_python/00_study_routes/syllabus_python.md) and [Python interview preparation](../03_python/00_study_routes/hftorg_python_interview_preparation.md). Python and C++ exercises are indexed by folder and shown as source code. They are learning exercises and have not been executed or certified as production code.
 
 ## Automation and containers
 

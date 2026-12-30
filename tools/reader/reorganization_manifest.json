@@ -147,8 +147,8 @@
     "destination": "03_python/00_study_routes/syllabus_cpp.md",
     "sha256": "57947052ed42b637cdba13be875bb50f694f819b81cc2fc108a3be4df14f7913"
   },
-  "learn_py/docs/squarepoint_python_interview_preparation.md": {
-    "destination": "03_python/00_study_routes/squarepoint_python_interview_preparation.md",
+  "learn_py/docs/hftorg_python_interview_preparation.md": {
+    "destination": "03_python/00_study_routes/hftorg_python_interview_preparation.md",
     "sha256": "669245269a0104eb093a8ff2f2884c1ce05ebd1eae349c17499a61bb5e929e55"
   },
   "learn_py/my-notes/disk.py": {

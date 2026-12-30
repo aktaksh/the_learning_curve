@@ -412,7 +412,7 @@ For each answer say: “Let me confirm input, output, scale, and failure behavio
 
 
 # Round 2
-Squarepoint Interview Syllabus
+hftorg Interview Syllabus
 P0 — 1. General Linux
 Boot flow: firmware → bootloader → kernel → systemd
 Processes, threads, signals and exit codes
